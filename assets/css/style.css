@@ -47,14 +47,15 @@ a:hover{opacity:.92}
   box-shadow: var(--shadow);
 }
 .brand strong{font-size:16px;letter-spacing:.2px}
-.brand span{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+.brand span{display:block;font-size:12px;color:var(--muted);margin-top:2px;white-space:nowrap}
 .nav{
-  display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end;
+  display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;
 }
 .nav a{
   font-size:13px;color:var(--muted);
-  padding:8px 10px;border-radius:12px;
+  padding:8px 9px;border-radius:12px;
   border:1px solid transparent;
+  white-space:nowrap;
 }
 .nav a.active, .nav a:hover{
   color:var(--text);
