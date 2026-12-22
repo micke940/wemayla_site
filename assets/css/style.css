@@ -62,6 +62,9 @@ a:hover{opacity:.92}
   border-color:var(--border);
   background:rgba(255,255,255,.03);
 }
+/* English nav labels are wider than Korean: tighten spacing slightly so 10 items stay on one line */
+html[lang="en"] .nav{gap:4px}
+html[lang="en"] .nav a{padding:8px 8px}
 .lang{
   display:flex;gap:8px;align-items:center;
   padding-left:10px;border-left:1px solid var(--border);
